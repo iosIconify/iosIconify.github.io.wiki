@@ -1,3 +1,5 @@
+![iOS iConify mockup](img/mockup1.png)
+
 Welcome to the iOS iConify wiki!
 
 Have you found a bug? [File an issue](https://github.com/iosIconify/iosIconify.github.io/issues/new)!
