@@ -1,4 +1,4 @@
-![iOS iConify mockup](img/mockup1.png)
+![iOS iConify mockup](https://iosiconify.github.io/img/mockup1.png)
 
 Welcome to the iOS iConify wiki!
 
