@@ -5,4 +5,4 @@
 5. Add the page that comes up to your home screen.
 6. Click on the button, and hey presto! Now the icon takes you to your website! <]:{D>
 
-Also, check out this [awesome video](https://youtu.be/QvRXn8yYOCc) by @PixelFireblade.
+Also, check out this [awesome video](https://youtu.be/QvRXn8yYOCc) by [@PixelFireblade](https://github.com/PixelFireblade).
